@@ -1,0 +1,6 @@
+{
+  "name": "City of Tallahassee Budget Playground",
+  "description": "An interactive data visualization and editorial dashboard template built with responsive SVG charts, live filters, scrollytelling columns, and accessible data tables. The sources are all from public records available on talgov.com and its associated sites (anything linked)",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
